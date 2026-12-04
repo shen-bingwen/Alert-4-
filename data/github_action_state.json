@@ -1,8 +1,8 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-04T02:46:46.237Z",
+  "updatedAt": "2026-12-04T05:41:19.149Z",
   "lastRunSummary": {
-    "checkedAt": "2026-12-04T02:46:43.120Z",
+    "checkedAt": "2026-12-04T05:41:16.602Z",
     "checkedCount": 2,
     "triggeredCount": 0,
     "notifyFailedCount": 0,
@@ -131,22 +131,22 @@
       "name": "沪深300ETF华泰柏瑞",
       "open": 4.152,
       "prevClose": 4.129,
-      "currentPrice": 4.114,
-      "rawChangePct": -0.3633,
-      "dropPct": 0.3633,
+      "currentPrice": 4.076,
+      "rawChangePct": -1.2836,
+      "dropPct": 1.2836,
       "source": "tencent",
-      "fetchedAt": "2026-12-04T02:46:46.236Z"
+      "fetchedAt": "2026-12-04T05:41:19.149Z"
     },
     "601360": {
       "symbol": "601360",
       "name": "三六零",
       "open": 8.98,
       "prevClose": 8.6,
-      "currentPrice": 8.55,
-      "rawChangePct": -0.5814,
-      "dropPct": 0.5814,
+      "currentPrice": 8.36,
+      "rawChangePct": -2.7907,
+      "dropPct": 2.7907,
       "source": "tencent",
-      "fetchedAt": "2026-12-04T02:46:46.236Z"
+      "fetchedAt": "2026-12-04T05:41:19.149Z"
     }
   },
   "anchors": {
