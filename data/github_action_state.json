@@ -1,14 +1,37 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-04T05:41:19.149Z",
+  "updatedAt": "2026-12-15T03:16:47.753Z",
   "lastRunSummary": {
-    "checkedAt": "2026-12-04T05:41:16.602Z",
+    "checkedAt": "2026-12-15T03:16:45.109Z",
     "checkedCount": 2,
-    "triggeredCount": 0,
+    "triggeredCount": 1,
     "notifyFailedCount": 0,
     "tradingTime": true
   },
   "alerts": [
+    {
+      "id": "2026-12-15T03:16:45.109Z:601360",
+      "symbol": "601360",
+      "name": "三六零",
+      "notes": "当前持有",
+      "currentPrice": 8.05,
+      "prevClose": 8.17,
+      "rawChangePct": -1.4688,
+      "dropPct": 1.4688,
+      "checkedAt": "2026-12-15T03:16:45.109Z",
+      "source": "tencent",
+      "triggerKind": "from_last_alert_price",
+      "basePrice": 8.48,
+      "initialBasePrice": 8.95,
+      "cumulativeDropPct": 10.0559,
+      "triggerCount": 2,
+      "nextTriggerPrice": 7.728,
+      "progressiveDropPct": 4,
+      "triggerDropPct": 4,
+      "notifyOk": true,
+      "notifySkipped": false,
+      "notifyMessage": "企业微信推送成功。"
+    },
     {
       "id": "2026-10-22T06:59:00.621Z:510300",
       "symbol": "510300",
@@ -129,24 +152,24 @@
     "510300": {
       "symbol": "510300",
       "name": "沪深300ETF华泰柏瑞",
-      "open": 4.152,
-      "prevClose": 4.129,
-      "currentPrice": 4.076,
-      "rawChangePct": -1.2836,
-      "dropPct": 1.2836,
+      "open": 4.05,
+      "prevClose": 4.07,
+      "currentPrice": 4.067,
+      "rawChangePct": -0.0737,
+      "dropPct": 0.0737,
       "source": "tencent",
-      "fetchedAt": "2026-12-04T05:41:19.149Z"
+      "fetchedAt": "2026-12-15T03:16:46.742Z"
     },
     "601360": {
       "symbol": "601360",
       "name": "三六零",
-      "open": 8.98,
-      "prevClose": 8.6,
-      "currentPrice": 8.36,
-      "rawChangePct": -2.7907,
-      "dropPct": 2.7907,
+      "open": 8.08,
+      "prevClose": 8.17,
+      "currentPrice": 8.05,
+      "rawChangePct": -1.4688,
+      "dropPct": 1.4688,
       "source": "tencent",
-      "fetchedAt": "2026-12-04T05:41:19.149Z"
+      "fetchedAt": "2026-12-15T03:16:46.742Z"
     }
   },
   "anchors": {
@@ -159,12 +182,12 @@
       "triggerCount": 4
     },
     "601360": {
-      "lastAlertPrice": 8.48,
-      "lastAlertAt": "2026-06-28T12:29:37.017Z",
+      "lastAlertPrice": 8.05,
+      "lastAlertAt": "2026-12-15T03:16:45.109Z",
       "initialBasePrice": 8.95,
-      "nextTriggerPrice": 8.1408,
+      "nextTriggerPrice": 7.728,
       "progressiveDropPct": 4,
-      "triggerCount": 1
+      "triggerCount": 2
     }
   }
 }
