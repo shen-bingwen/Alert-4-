@@ -1,10 +1,10 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-15T03:16:47.753Z",
+  "updatedAt": "2026-12-16T02:50:09.250Z",
   "lastRunSummary": {
-    "checkedAt": "2026-12-15T03:16:45.109Z",
+    "checkedAt": "2026-12-16T02:50:04.487Z",
     "checkedCount": 2,
-    "triggeredCount": 1,
+    "triggeredCount": 0,
     "notifyFailedCount": 0,
     "tradingTime": true
   },
@@ -152,24 +152,24 @@
     "510300": {
       "symbol": "510300",
       "name": "沪深300ETF华泰柏瑞",
-      "open": 4.05,
-      "prevClose": 4.07,
+      "open": 4.045,
+      "prevClose": 4.065,
       "currentPrice": 4.067,
-      "rawChangePct": -0.0737,
-      "dropPct": 0.0737,
+      "rawChangePct": 0.0492,
+      "dropPct": 0,
       "source": "tencent",
-      "fetchedAt": "2026-12-15T03:16:46.742Z"
+      "fetchedAt": "2026-12-16T02:50:09.250Z"
     },
     "601360": {
       "symbol": "601360",
       "name": "三六零",
-      "open": 8.08,
-      "prevClose": 8.17,
-      "currentPrice": 8.05,
-      "rawChangePct": -1.4688,
-      "dropPct": 1.4688,
+      "open": 7.99,
+      "prevClose": 8.04,
+      "currentPrice": 8.01,
+      "rawChangePct": -0.3731,
+      "dropPct": 0.3731,
       "source": "tencent",
-      "fetchedAt": "2026-12-15T03:16:46.742Z"
+      "fetchedAt": "2026-12-16T02:50:09.250Z"
     }
   },
   "anchors": {
